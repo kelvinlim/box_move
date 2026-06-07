@@ -1,0 +1,24 @@
+# Secrets — never commit
+box_config.json
+umn_box_config.json
+.box_move_tokens.json
+*.token
+
+# Run artifacts
+box_move_plan.jsonl
+box_move_log.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Claude Code
+.claude/
