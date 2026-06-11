@@ -2,6 +2,7 @@
 box_config.json
 umn_box_config.json
 .box_move_tokens.json
+686663__config.json
 *.token
 
 # Run artifacts
